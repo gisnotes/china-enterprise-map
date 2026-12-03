@@ -5,7 +5,7 @@ import Components from 'unplugin-vue-components/vite';
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers';
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/china-corp-ol/' : '/',
+  base: process.env.GITHUB_ACTIONS ? '/china-enterprise-map/' : '/',
   plugins: [
     vue(),
     AutoImport({
