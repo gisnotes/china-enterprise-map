@@ -48,7 +48,7 @@
             <strong>{{ top500CityCount }}</strong>
           </div>
           <div class="stat-card">
-            <span class="stat-label">总营收(万亿)</span>
+            <span class="stat-label">营收(万亿)</span>
             <strong>{{ totalRevenueTrillion }}</strong>
           </div>
         </div>
